@@ -44,7 +44,7 @@ private:
   // the reservation button must not trigger the "delivery reservation" function.
   // So in the AUTONOMOUS mode the reservation button output is held until the engage button
   // is released, and dropped if the double button engage was accepted meanwhile.
-  bool use_double_button_{false};
+  bool use_double_button_{true};  // overwritten by the parameter (launch default: true)
   double decision_grace_sec_;
   double max_wait_sec_;
   bool engage_pressed_{false};

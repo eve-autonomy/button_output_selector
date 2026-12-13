@@ -15,8 +15,8 @@
 -->
 
 <launch>
-    <!-- false: conventional / true: engage button + delivery reservation button -->
-    <arg name="use_double_button" default="false" />
+    <!-- true (default): engage button + delivery reservation button / false: conventional (only for unavoidable cases) -->
+    <arg name="use_double_button" default="true" />
     <node pkg="button_output_selector" exec="button_output_selector_node" name="button_output_selector" output="screen">
       <param name="use_sim_time" value="$(env AW_ROS2_USE_SIM_TIME false)" />
       <param from="$(find-pkg-share button_output_selector)/config/button_output_selector.param.yaml" />
